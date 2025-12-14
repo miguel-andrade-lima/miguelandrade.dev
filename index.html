@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio — Miguel Andrade</title>
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+
+
+      <!-- LOGO -->
+      <div class="brand">
+        <div class="logo" id="logo">miguelandrade.dev</div>
+      </div>
+
+
+      <!-- SEARCH - ACESSÍVEL -->
+      <form class="search-bar" role="search" aria-label="Pesquisar conteúdo do site">
+        <label for="searchInput"></label>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="Buscar no portfólio..." aria-label="Campo de busca" />
+          <button type="submit" aria-label="Buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </form>
+
+
+      <!-- NAV -->
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+
+      <!-- AÇÕES -->
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Alternar tema">🌙</button>
+        <button id="menuBtn" class="menu-btn" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1>Transformando ideias em experiências digitais</h1>
+          <p class="lead">Desenvolvedor Front-end — interfaces rápidas, limpas e com atenção ao detalhe.</p>
+
+
+          <div class="hero-cta">
+            <a class="btn-primary" href="#projetos">Ver Projetos</a>
+            <button id="btnCriativo" class="btn-ghost">Surpresa criativa</button>
+          </div>
+
+
+          <p id="textoCriativo" class="texto-criativo" aria-live="polite"></p>
+        </div>
+
+
+        <div class="hero-right">
+          <img id="avatar" src="imagens/foto_miguel.png" alt="Foto do Miguel"
+            onerror="this.style.opacity=.25" />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section destaque">
+      <div class="container">
+        <h2>Sobre mim</h2>
+
+
+        <div class="sobre-grid">
+          <div class="card about-card">
+            <p>Sou estudante de Engenharia de Software no Centro Universitário de Brasília. Sempre procurando aprender
+              novas tecnologias.</p>
+            <ul class="skills">
+              <li>HTML • CSS • JavaScript • Python</li>
+            </ul>
+          </div>
+
+
+          <div class="card about-stats">
+            <div class="stat"><strong>2º</strong><span> semestre</span></div>
+            <div class="stat"><strong>+10</strong><span> projetos</span><small> concluídos</small></div>
+            <div class="stat"><strong>DEV</strong><span> Front-end</span></div>
+            <div class="stat"><strong>CyberSecurity</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2>Projetos em destaque</h2>
+
+
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" id="carPrev" aria-label="Anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+
+          <div class="carousel-viewport">
+            <ul class="carousel-track" id="carouselTrack">
+              <li class="carousel-item">
+                <div class="project-card">
+                  <h3>Projeto 1</h3>
+                  <p>Landing page responsiva com animações e boa performance.</p>
+                  <a class="project-link" href="#">Ver projeto →</a>
+                </div>
+              </li>
+
+
+              <li class="carousel-item">
+                <div class="project-card">
+                  <h3>Projeto 2</h3>
+                  <p>Dashboard administrativo com gráficos e filtros.</p>
+                  <a class="project-link" href="#">Ver projeto →</a>
+                </div>
+              </li>
+
+
+              <li class="carousel-item">
+                <div class="project-card">
+                  <h3>Projeto 3</h3>
+                  <p>Aplicação SPA com integração a API e autenticação.</p>
+                  <a class="project-link" href="#">Ver projeto →</a>
+                </div>
+              </li>
+
+
+              <li class="carousel-item">
+                <div class="project-card">
+                  <h3>Projeto 4</h3>
+                  <p>Portfólio interativo com micro-interactions.</p>
+                  <a class="project-link" href="#">Ver projeto →</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+
+          <button class="carousel-btn next" id="carNext" aria-label="Próximo">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTATO -->
+    <section id="contato" class="section destaque">
+      <div class="container">
+        <h2>Contato</h2>
+
+
+        <div class="contact-grid">
+          <form class="form-contato" id="contactForm">
+            <input name="name" type="text" placeholder="Seu nome" required />
+            <input name="email" type="email" placeholder="Seu email" required />
+            <textarea name="message" rows="5" placeholder="Sua mensagem" required></textarea>
+
+
+            <button type="submit" class="btn-primary">Enviar mensagem</button>
+          </form>
+
+
+          <aside class="contact-info card">
+            <p><i class="fa-solid fa-envelope"></i> miguel@email.com</p>
+            <p><i class="fa-solid fa-phone"></i> (11) 90000-0000</p>
+            <p><i class="fa-brands fa-instagram"></i> @miguel.dev</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="container footer-grid">
+ 
+      <!-- COLUNA 1 — SOBRE -->
+      <div class="footer-col">
+        <h3>miguelandrade.dev</h3>
+        <p>Desenvolvedor Front-end e estudante de Engenharia de Software. Criando interfaces modernas, rápidas e acessíveis.</p>
+      </div>
+ 
+      <!-- COLUNA 2 — LINGUAGENS COM ÍCONES -->
+      <div class="footer-col">
+        <h4>Linguagens & Tecnologias</h4>
+        <ul class="footer-list">
+          <li><i class="fa-brands fa-html5"></i> HTML5</li>
+          <li><i class="fa-brands fa-css3-alt"></i> CSS3</li>
+          <li><i class="fa-brands fa-js"></i> JavaScript</li>
+          <li><i class="fa-brands fa-python"></i> Python</li>
+        </ul>
+      </div>
+ 
+      <!-- COLUNA 3 — CONTATO -->
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul class="footer-list">
+          <li><i class="fa-solid fa-envelope"></i> miguel@email.com</li>
+          <li><i class="fa-solid fa-phone"></i> (11) 90000-0000</li>
+          <li><i class="fa-brands fa-instagram"></i> @miguel.dev</li>
+        </ul>
+      </div>
+ 
+      <!-- COLUNA 4 — REDES -->
+      <div class="footer-col">
+        <h4>Redes</h4>
+        <div class="footer-social">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="footer-bottom">
+      © 2025 Miguel Andrade — Portfólio profissional
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
